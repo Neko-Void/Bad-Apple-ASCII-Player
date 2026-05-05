@@ -9,3 +9,13 @@ Real-time Conversion: Uses OpenCV to transform video frames into high-quality AS
 High Performance: Uses persistent requests.Session for faster API calls and smooth playback.
 
 Smart Sync: Includes a "catch-up" mechanism to stay synced even if the server lags.
+
+🚀 Installation
+Clone the repository (or download the script).
+
+Install dependencies:
+
+Bash
+pip install opencv-python requests
+
+Add your video: Place your badapple.mp4 file in the same folder.
