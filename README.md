@@ -19,3 +19,13 @@ Bash
 pip install opencv-python requests
 
 Add your video: Place your badapple.mp4 file in the same folder.
+
+⚙️ Configuration
+Open badapple_stoat.py and fill in your details:
+
+TOKEN: Your account session token.
+
+CHANNEL_ID: The ID of the channel where you want to stream.
+
+⚠️ Safety Warning
+Never share your TOKEN! Always remove your token from the code before uploading or sharing your script with others.
