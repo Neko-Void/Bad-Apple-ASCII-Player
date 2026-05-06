@@ -3,6 +3,8 @@
 My youtube video test: https://www.youtube.com/watch?v=3p6y2Uzsea0&t=76s
 
 Python Code to play badapple (or other vid but i recommand badapple) in real time in soat chat.
+
+
 Bad Apple ASCII Streamer for Stoat
 A Python script that plays the legendary "Bad Apple!!" video in ASCII art directly within a Stoat or Revolt chat channel.
 
